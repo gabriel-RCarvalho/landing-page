@@ -574,6 +574,11 @@ video {
   height: 2rem;
 }
 
+.size-16{
+  width: 4rem;
+  height: 4rem;
+}
+
 .h-1\/4{
   height: 25%;
 }
@@ -586,12 +591,20 @@ video {
   max-height: 400px;
 }
 
+.max-w-\[380px\]{
+  max-width: 380px;
+}
+
 .max-w-\[400px\]{
   max-width: 400px;
 }
 
-.max-w-\[380px\]{
-  max-width: 380px;
+.max-w-\[200px\]{
+  max-width: 200px;
+}
+
+.max-w-\[260px\]{
+  max-width: 260px;
 }
 
 .grid-flow-row{
@@ -634,6 +647,18 @@ video {
   gap: 2rem;
 }
 
+.gap-16{
+  gap: 4rem;
+}
+
+.gap-3{
+  gap: 0.75rem;
+}
+
+.gap-2{
+  gap: 0.5rem;
+}
+
 .overflow-hidden{
   overflow: hidden;
 }
@@ -656,18 +681,22 @@ video {
   background-color: rgb(17 190 147 / var(--tw-bg-opacity, 1));
 }
 
-.bg-white{
-  --tw-bg-opacity: 1;
-  background-color: rgb(248 248 248 / var(--tw-bg-opacity, 1));
-}
-
 .bg-secondary{
   --tw-bg-opacity: 1;
   background-color: rgb(73 156 228 / var(--tw-bg-opacity, 1));
 }
 
+.bg-white{
+  --tw-bg-opacity: 1;
+  background-color: rgb(248 248 248 / var(--tw-bg-opacity, 1));
+}
+
 .p-3{
   padding: 0.75rem;
+}
+
+.p-8{
+  padding: 2rem;
 }
 
 .px-4{
@@ -695,14 +724,14 @@ video {
   padding-bottom: 0.5rem;
 }
 
-.py-9{
-  padding-top: 2.25rem;
-  padding-bottom: 2.25rem;
-}
-
 .py-8{
   padding-top: 2rem;
   padding-bottom: 2rem;
+}
+
+.py-9{
+  padding-top: 2.25rem;
+  padding-bottom: 2.25rem;
 }
 
 .text-center{
@@ -738,17 +767,27 @@ video {
   line-height: 1.75rem;
 }
 
-.font-semibold{
-  font-weight: 600;
+.text-xl{
+  font-size: 1.25rem;
+  line-height: 1.75rem;
 }
 
 .font-extrabold{
   font-weight: 800;
 }
 
+.font-semibold{
+  font-weight: 600;
+}
+
 .text-black{
   --tw-text-opacity: 1;
   color: rgb(19 24 26 / var(--tw-text-opacity, 1));
+}
+
+.text-gray{
+  --tw-text-opacity: 1;
+  color: rgb(84 96 102 / var(--tw-text-opacity, 1));
 }
 
 .text-secondary{
@@ -759,11 +798,6 @@ video {
 .text-white{
   --tw-text-opacity: 1;
   color: rgb(248 248 248 / var(--tw-text-opacity, 1));
-}
-
-.text-gray{
-  --tw-text-opacity: 1;
-  color: rgb(84 96 102 / var(--tw-text-opacity, 1));
 }
 
 .drop-shadow-lg{
