@@ -5,10 +5,14 @@ module.exports = {
     extend: {
       colors: {
 
-        primaria: "#2a6fa8",
+        main: "#11BE93",
+        secondary: "#499CE4",
+        black: "#13181A",
+        white: "#F8F8F8",
+        gray: "#546066",
       },
       fontFamily:{
-        op_sans: ["Open Sans", "sans-serif"], 
+        main: ["Albert Sans", "sans-serif"],
       }
     },
   },
