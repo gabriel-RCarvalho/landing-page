@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="./output.css" rel="stylesheet" />
+    <title>Document</title>
+
+    <script
+      src="https://kit.fontawesome.com/39227e3d31.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body class="font-main">
+    <!-- header -->
+    <header
+      class="bg-black text-white flex flex-row justify-between px-8 lg:px-[120px] py-9 items-center"
+    >
+      <div class="flex flex-row gap-4 items-center">
+        <div class="size-12">
+          <img src="./img/icon_logo.png" alt="logo do site" />
+        </div>
+        <h1 class="text-4xl">Portifólio</h1>
+      </div>
+
+      <div class="hidden lg:flex lg:flex-row items-center gap-8">
+        <a class="text-2xl hover:text-main transition duration-200" href="#hero"
+          >Início</a
+        >
+        <a
+          class="text-2xl hover:text-main transition duration-200"
+          href="#projetos"
+          >Projetos</a
+        >
+        <a
+          href="https://www.linkedin.com/in/gabriel-carvalho-b8a214326/"
+          target="_blank"
+          class="text-2xl font-semibold text-white bg-main px-4 py-2 rounded-2xl hover:bg-teal-600 transition duration-200"
+        >
+          Entre em Contato
+        </a>
+      </div>
+      <div class="size-8 lg:hidden">
+        <img src="./img/icon_hamburguer.png" alt="sinal de sidebar" />
+      </div>
+    </header>
+
+    <!-- hero -->
+    <section
+      id="hero"
+      class="flex flex-col lg:flex-row-reverse min-h-screen items-center text-black px-6 lg:px-[120px] py-16 bg-white"
+    >
+      <div
+        class="lg:w-1/2 max-w-[400px] max-h-[400px] lg:max-w-[700px] lg:max-h-[700px] rounded-full"
+      >
+        <img src="./img/dev2.png" alt="Treinee da byron" />
+      </div>
+
+      <div class="lg:w-1/2 lg:max-w-[560px] flex flex-col gap-12">
+        <div
+          class="text-center lg:text-start flex flex-col items-center lg:items-start gap-8"
+        >
+          <div class="flex flex-col gap-8 max-w-3/4">
+            <h2 class="text-5xl">
+              Conheça o <span class="text-secondary">Gabriel</span>
+            </h2>
+            <div class="flex flex-col gap-4">
+              <h3 class="text-2xl">
+                Treinee da <span class="text-secondary">byron</span>
+              </h3>
+              <p class="text-base">
+                Estudante ingressante na Unifei, no curso de Ciência da
+                Computação
+              </p>
+            </div>
+          </div>
+
+          <a
+            href="https://www.linkedin.com/in/gabriel-carvalho-b8a214326/"
+            target="_blank"
+            ><button
+              class="text-2xl font-semibold text-white bg-main px-4 py-2 rounded-2xl hover:bg-teal-600 transition duration-200"
+            >
+              SAIBA MAIS
+            </button></a
+          >
+        </div>
+        <div
+          class="flex flex-row justify-between items-center lg:justify-start gap-8"
+        >
+          <p class="text-2xl">Me contate</p>
+          <div class="flex flex-row gap-6">
+            <div class="size-12">
+              <a href="http://instagram.com/gabriel_rcarvalho_" target="_blank"
+                ><img src="./img/icon_instagram.png" alt=""
+              /></a>
+            </div>
+            <div class="size-12">
+              <a
+                href="https://www.linkedin.com/in/gabriel-carvalho-b8a214326/"
+                target="_blank"
+                ><img src="./img/icon_linkedin.png" alt=""
+              /></a>
+            </div>
+            <div>
+              <a href="https://github.com/GabrielRC2" target="_blank">
+                <i class="fa-brands fa-github size-12 text-main"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- últimos projetos -->
+    <section
+      id="projetos"
+      class="bg-secondary px-6 py-8 text-black flex flex-col gap-8 lg:gap-16 items-center"
+    >
+      <h2 class="text-white font-extrabold text-2xl">Últimos Projetos</h2>
+      <div
+        class="grid grid-flow-row grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12"
+      >
+        <!-- card -->
+        <div
+          class="bg-white max-w-[380px] flex flex-col rounded-lg p-3 gap-4 drop-shadow-lg"
+        >
+          <div class="h-3/4 rounded-lg overflow-hidden">
+            <img src="./img/img_interclasse.jpg" alt="" />
+          </div>
+          <div class="h-1/4">
+            <h3 class="text-lg">InterClass Manager</h3>
+            <p class="text-base text-gray">
+              Projeto para gerenciar o evento de interclasse feito no último ano
+              do ensino médio.
+            </p>
+          </div>
+        </div>
+
+        <!-- card -->
+        <div
+          class="bg-white max-w-[380px] flex flex-col rounded-lg p-3 gap-4 drop-shadow-lg"
+        >
+          <div class="h-3/4 rounded-lg overflow-hidden">
+            <img src="./img/img_hackathon.jpg" alt="" />
+          </div>
+          <div class="h-1/4">
+            <h3 class="text-lg">Hackathon</h3>
+            <p class="text-base text-gray">
+              Projeto em grupo feito durante o evento de Hackathon da Unifei.
+            </p>
+          </div>
+        </div>
+
+        <!-- card -->
+        <div
+          class="bg-white max-w-[380px] flex flex-col rounded-lg p-3 gap-4 drop-shadow-lg"
+        >
+          <div class="h-3/4 rounded-lg overflow-hidden">
+            <img src="./img/img_portfolio.jpg" alt="" />
+          </div>
+          <div class="h-1/4">
+            <h3 class="text-lg">Portfólio</h3>
+            <p class="text-base text-gray">
+              O projeto da semana anterior da capacitação da byron
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- footer -->
+    <footer
+      class="bg-black text-white flex flex-col lg:items-center p-8 gap-16 lg:gap-8"
+    >
+      <div
+        class="flex flex-col lg:flex-row gap-16 items-center justify-between"
+      >
+        <div class="flex flex-col items-center gap-3 lg:w-1/3">
+          <div class="size-16">
+            <img src="./img/icon_logo.png" alt="logo do site" />
+          </div>
+          <p class="text-xl">Design por Gabriel Carvalho</p>
+        </div>
+        <div class="text-center gap-2 lg:w-1/3">
+          <h3 class="text-2xl">SOBRE MIM</h3>
+          <p class="text-base">
+            Estudante ingressante na Unifei, no curso de Ciência da Computação
+          </p>
+        </div>
+      </div>
+
+      <div
+        class="flex flex-col lg:flex-row lg:justify-center gap-2 items-center"
+      >
+        <p class="text-2xl">Desenvolvido por</p>
+        <div class="max-w-[260px]">
+          <img src="./img/logo_byron.png" alt="" />
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
